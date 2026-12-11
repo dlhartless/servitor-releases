@@ -1,0 +1,30 @@
+Tacticus Codex: Servitor
+Copyright (c) 2026 Tacticus Codex. All rights reserved.
+
+You may download the Servitor installers published in this repository, and install and
+use Servitor, free of charge.
+
+Recordings, replays and anything else you make with Servitor belong to you.
+
+You may not:
+
+  - redistribute the installers or the installed application, in whole or in part. Share a
+    link to this repository or to https://tacticuscodex.com/servitor instead;
+  - modify, reverse engineer, decompile or disassemble the application, except where
+    applicable law, or a licence named in the next paragraph, allows it;
+  - remove or change any copyright or licence notice.
+
+Servitor includes third-party components (including Electron, Chromium and FFmpeg) that are
+licensed under their own terms. Those terms are installed with the application and govern
+those components. Nothing in this licence limits your rights under them.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+Servitor is an unofficial companion app. It is not affiliated with, endorsed by or sponsored
+by Snowprint Studios or Games Workshop. Warhammer 40,000 and Tacticus are trademarks of their
+respective owners.
