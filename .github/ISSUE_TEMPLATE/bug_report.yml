@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Servitor is broken or behaves oddly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please don't post your API token, your email address or guildmates' names.
+        For a security problem, use [private reporting](https://github.com/dlhartless/servitor-releases/security/advisories/new) instead.
+  - type: input
+    id: version
+    attributes:
+      label: Servitor version
+      description: Settings > About
+      placeholder: 1.6.0-beta.1
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options:
+        - Installing or updating
+        - Signing in
+        - Overlay
+        - Recording
+        - Replays
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or log lines (optional)
+      description: The log is main.log, under Settings > About > Open logs folder. It can contain your Windows user name, so paste only the lines that matter and check them first.
